@@ -1,6 +1,6 @@
 template-file-path: Vx-S3.yaml
 parameters:
-  BucketName: hchitrads310hemant
+  BucketName: 12hemanthhci2
   Environment: dev
   LoggingBucketName: kemshchitradmybucket
 tags: {}
